@@ -19,9 +19,13 @@ public class Booking {
         this.time = time;
     }
     public int getId() { return id; }
+    public String getCustomerName() { return customerName; }
+    public Treatment getTreatment() { return treatment; }
     public Hairdresser getHairdresser() { return hairdresser; }
     public LocalDate getDate() { return date; }
     public LocalTime getTime() { return time; }
+
+    @Override
     public String toString() {
         return String.format("#%d | %s | %s | %s | %s | %s | %d kr",
                 id, customerName, hairdresser.getName(), date, time,
